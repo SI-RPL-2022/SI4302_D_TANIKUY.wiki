@@ -1,4 +1,4 @@
-<img width="250" alt="8D3203FB-D7F4-41BE-BAFF-E24FC42B2204" src="https://user-images.githubusercontent.com/92001482/160283241-6d23d990-6e7e-4c3d-9d71-c52d1cb2ce73.PNG">
+<img width="250" alt="8D3203FB-D7F4-41BE-BAFF-E24FC42B2204-removebg-preview" src="https://user-images.githubusercontent.com/92001482/160283317-74cc7a39-d72b-472d-9bd6-f1999600daef.png">
 “TaniKuy : Aplikasi berbasis website yang berisi edukasi terkait sektor pertanian”
 Member:
 * Brilian Bizurai 			(1202194161)
